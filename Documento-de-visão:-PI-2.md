@@ -13,3 +13,22 @@ O site desenvolvido pretende abranger o máximo do município em todos os aspect
 
 ## 1.3 Visão Geral 
 Esse documento visa demarcar os processos de desenvolvimento do site em questão. Como site exclusivo para exposição de dados, seguimos uma simples sequência de passos. Começando por uma pesquisa, da qual foi supervisionado pela prof.ª Sammya Chaves, onde obteve-se dados de cunho geográfico (população, PIB, Extensão territorial e etc.). Em seguida, registraram os dados em documentos, e finalmente expuseram em um site para acesso público.
+
+# 2 Descrições da parte interessada e do usuário
+## 2.1 Resumo da parte interessada
+|Nome|Descrição|Responsabilidade|
+|----|---------|----------------|
+|Equipe de desenvolvimento: JG & KI compane|Estudantes da matéria APdSe Projeto Integrador no IFPI campus Angical do Piauí|Desenvolver o site|
+|Equipe de gestão do projeto: Mike Cristhian e Sammya Chaves|Professores de Projeto Integrador no IFPI Campus Angical|Gerir processo de pesquisa e desenvolvimento|
+
+## 2.2 Principais necessidades da parte interessada
+|Necessidade|Prioridade|Interesses|Solução atual|
+|-----------|----------|----------|-------------|
+|Expor dados sobre a cidade|Média necessidade|Apresentar mais  da cidade para seus possíveis visitantes|Usar de mídias sobre a cidade de forma dinâmica|
+
+
+
+
+# 3 Visão geral do produto
+## 3.1. Perspectiva do produto
+O produto mostrará aos vizinhos do município e mais que eles, quão belo pode ser Jardim do Mulato, garantindo a ele uma nova visão.
