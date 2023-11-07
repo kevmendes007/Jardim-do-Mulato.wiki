@@ -9,7 +9,7 @@ Esse projeto pretende trazer informações do meio comercial e cultural de Jardi
 
 A dupla em questão com a supervisão do Professor Mike Cristhian, identificaram meio aos outros municípios um que se vê apagado, sem informações sobre, ou melhor, informações reunidas e expostas de forma prática e acessível. 
 
-O site desenvolvido pretende abranger o máximo da cidade em todos os aspectos.
+O site desenvolvido pretende abranger o máximo do município em todos os aspectos.
 
 ## 1.3 Visão Geral 
 Esse documento visa demarcar os processos de desenvolvimento do site em questão. Como site exclusivo para exposição de dados, seguimos uma simples sequência de passos. Começando por uma pesquisa, da qual foi supervisionado pela prof.ª Sammya Chaves, onde obteve-se dados de cunho geográfico (população, PIB, Extensão territorial e etc.). Em seguida, registraram os dados em documentos, e finalmente expuseram em um site para acesso público.
