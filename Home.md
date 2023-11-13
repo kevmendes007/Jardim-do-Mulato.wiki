@@ -1,5 +1,5 @@
 # Projeto Integrador II
-O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
+O Projeto é running example da disciplina de Projeto Integrador II.
 
 # Equipe
 |Nome|Responsabilidade|E-mail|Github|
