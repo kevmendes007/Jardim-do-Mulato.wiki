@@ -1,4 +1,4 @@
-# Projeto Jardim do Mulato
+# Projeto Integrador II
 O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
 
 # Equipe
