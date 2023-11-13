@@ -7,7 +7,7 @@ O blog/site tem como objetivo principal reunir, organizar, documentar e expor os
 ## 1.2 Escopo
 Esse projeto pretende trazer informações do meio comercial e cultural de Jardim do Mulato, além de facilitar o acesso aos mesmos, apresentando ao público os restaurantes e pontos turísticos.
 
-A dupla em questão com a supervisão do Professor Mike Cristhian, identificaram meio aos outros municípios um que se vê apagado, sem informações sobre, ou melhor, informações reunidas e expostas de forma prática e acessível. 
+A dupla em questão com a supervisão do Professor Mike Christian, identificaram meio aos outros municípios um que se vê apagado, sem informações sobre, ou melhor, informações reunidas e expostas de forma prática e acessível. 
 
 O site desenvolvido pretende abranger o máximo do município em todos os aspectos.
 
@@ -19,7 +19,7 @@ Esse documento visa demarcar os processos de desenvolvimento do site em questão
 |Nome|Descrição|Responsabilidade|
 |----|---------|----------------|
 |Equipe de desenvolvimento: JG & KI compane|Estudantes da matéria APdSe Projeto Integrador no IFPI campus Angical do Piauí|Desenvolver o site|
-|Equipe de gestão do projeto: Mike Cristhian e Sammya Chaves|Professores de Projeto Integrador no IFPI Campus Angical|Gerir processo de pesquisa e desenvolvimento|
+|Equipe de gestão do projeto: Mike Christian e Sammya Chaves|Professores de Projeto Integrador no IFPI Campus Angical|Gerir processo de pesquisa e desenvolvimento|
 
 ## 2.2 Principais necessidades da parte interessada
 |Necessidade|Prioridade|Interesses|Solução atual|
