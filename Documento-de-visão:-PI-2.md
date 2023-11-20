@@ -46,7 +46,7 @@ Apesar da emancipação tardia, em 1992. Jardim do Mulato, inicia sua história 
 
 Resumidamente, surgiu quando cearenses passavam pelo local em busca de chegar em Caxias-MA, enquanto passavam, hospedaram-se  na casa de uma família indígena da tribo Bragady, eles tinham pele escura e chamavam o tom da pele de Mulato, o que deu o nome ao povoado.
 
-# 4.2. ODS's de JM
+## 4.2. ODS's de JM
 Em geral as ODSs apontam um mau desenvolvimento na cidade, levando em consideração a apresentação gráfica das mesmas, onde no primeiro contato se tem cores quentes (vermelho, laranja e amarelo), que naturalmente apontam mau resultado.
 
 #### Erradicar a pobreza
